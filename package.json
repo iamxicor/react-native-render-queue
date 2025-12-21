@@ -43,14 +43,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/himanshukushwah/react-native-render-queue.git"
+    "url": "git+https://github.com/iamxicor/react-native-render-queue.git"
   },
-  "author": "Himanshu Kushwah <your-email@example.com> (https://github.com/himanshukushwah)",
+  "author": "Himanshu Kushwah hkxicor@gmail.com (https://github.com/iamxicor)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/himanshukushwah/react-native-render-queue/issues"
+    "url": "https://github.com/iamxicor/react-native-render-queue/issues"
   },
-  "homepage": "https://github.com/himanshukushwah/react-native-render-queue#readme",
+  "homepage": "https://github.com/iamxicor/react-native-render-queue#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
